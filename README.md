@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0867-transpose-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/akashkumar6205/DSA-Platforms/tree/master/1539-kth-missing-positive-number) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/akashkumar6205/DSA-Platforms/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Matrix
@@ -27,10 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0240-search-a-2d-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0867-transpose-matrix) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0054-spiral-matrix) |
+| [0867-transpose-matrix](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0867-transpose-matrix) |
 ## Hash Table
 |  |
 | ------- |
