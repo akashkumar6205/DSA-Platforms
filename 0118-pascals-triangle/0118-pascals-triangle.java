@@ -1,34 +1,22 @@
 class Solution {
+      public List<List<Integer>> generate(int n) {
+        List<List<Integer>> ans = new ArrayList<>();
 
-     public int nCr(int n, int r) {
-        r = Math.min(r, n - r);
-
-        long res = 1;
-
-        for (int i = 0; i < r; i++) {
-            res = res * (n - i);
-            res = res / (i + 1);
-        }
-
-        return (int) res;
-    }
-
-
-    public List<List<Integer>> generate(int numRows) {
-
-    List<List<Integer>> ans = new ArrayList<>();
-     for (int row = 1; row <= numRows; row++) {
-
-            List<Integer> temp = new ArrayList<>();
-
-            for (int col = 1; col <= row; col++) {
-                temp.add(nCr(row - 1, col - 1));
+        for(int i=0; i<n; i++){
+            ans.add(new ArrayList<Integer>());
+            for(int j=0; j<=i; j++){
+                //for first and last
+                if(j==0 || j==i) { // i or j agar empty hai to 1 add kar do
+                    ans.get(i).add(1);
+                }
+                //middle value
+                else{
+                    int midval = ans.get(i-1).get(j) + ans.get(i-1).get(j-1);
+                    ans.get(i).add(midval);
+                }
             }
-
-            ans.add(temp);
+           
         }
-
         return ans;
-        
     }
 }
