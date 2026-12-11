@@ -1,23 +1,14 @@
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
-        int rows = matrix.length;
-        int cols = matrix[0].length;
-
-        int lo = 0;
-        int hi = cols - 1;
-
-        while (lo < rows && hi >= 0) {
-            if (matrix[lo][hi] == target) {
-                return true;
-            } 
-            else if (matrix[lo][hi] > target) {
-                hi--;
-            } 
-            else {
-                lo++;
-            }
+        int m = matrix.length;
+        int n = matrix[0].length;
+        int i = 0;
+        int j = n-1;
+        while(i<m && j>=0){
+            if(matrix[i][j] > target) j--;  //col mai  -- karo
+            else if(matrix[i][j] < target) i++; //row mai ++
+            else return true;
         }
-
         return false;
     }
 }
