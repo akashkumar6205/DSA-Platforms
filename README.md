@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0119-pascals-triangle-ii) |
 | [0189-rotate-array](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0240-search-a-2d-matrix-ii) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0119-pascals-triangle-ii) |
 ## Sorting
 |  |
 | ------- |
