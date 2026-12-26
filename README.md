@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0119-pascals-triangle-ii) |
+| [0509-fibonacci-number](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0189-rotate-array) |
 | [0441-arranging-coins](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0441-arranging-coins) |
+| [0509-fibonacci-number](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -106,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/akashkumar6205/DSA-Platforms/tree/master/2062-count-vowel-substrings-of-a-string) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/akashkumar6205/DSA-Platforms/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
